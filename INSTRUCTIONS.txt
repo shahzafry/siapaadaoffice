@@ -1,0 +1,15 @@
+Sales Team Leave System
+=======================
+
+HOW TO RUN:
+1. Open this folder in VS Code or Terminal.
+2. Run `npm install` (this installs the necessary libraries).
+3. Run `npm run dev` to start the application.
+4. Open the link shown (e.g., http://localhost:5173).
+
+FEATURES INCLUDED:
+- Team Leave Calendar with Monthly View.
+- Team Filter Bar (Farizul, Hazim, etc.).
+- Apply Leave, Leave Record (Editable Balances), View Filter.
+- Google Calendar Integration.
+- Delete Leave Functionality.
